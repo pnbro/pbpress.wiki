@@ -1,5 +1,3 @@
-# Welcome to the PBPress wiki.
-
 ## Index
 
 * hook
