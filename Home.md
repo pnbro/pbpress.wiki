@@ -1,6 +1,6 @@
 # Welcome to the PBPress wiki.
 
-Index
+## Index
 
 * hook
 * pbdb(Access database)
