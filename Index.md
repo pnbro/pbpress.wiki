@@ -15,5 +15,4 @@
 * page
 * page builder
 * menu
-
-## Develop a theme
+* develop a theme
