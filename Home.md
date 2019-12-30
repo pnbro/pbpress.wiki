@@ -11,6 +11,7 @@
 * authority
 * theme
 * page
-* page builder
 * menu
 * develop a theme
+* page builder
+* develop a page builder element
