@@ -12,6 +12,7 @@
 * theme
 * page
 * menu
+* utils
 * develop a theme
 * page builder
 * develop a page builder element
